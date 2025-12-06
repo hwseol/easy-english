@@ -7,3 +7,7 @@ build/
 .vscode/
 .idea/
 
+backend/*.json
+backend/**/*.json
+.env
+*.env
